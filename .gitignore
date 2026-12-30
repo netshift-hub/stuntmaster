@@ -1,0 +1,7 @@
+# Nobody's disc image, whatever it is called.
+*.bin
+*.iso
+*.cue
+*.img
+discimage/*
+!discimage/Put your bin or iso here.txt

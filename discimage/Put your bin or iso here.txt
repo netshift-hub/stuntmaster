@@ -1,0 +1,8 @@
+Put the disc image of your own copy of the original game in this folder:
+Jackie Chan Stuntmaster, US version (SLUS-00684), a .bin or .iso file.
+If it came as a .bin with a .cue, only the .bin is needed.
+
+Then start Stuntmaster. It reads the image once, which takes about a minute.
+After that you can delete the image from here to save space.
+
+Keep only one image in here, and do not share it.
